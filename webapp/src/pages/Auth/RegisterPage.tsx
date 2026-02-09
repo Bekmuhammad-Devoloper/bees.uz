@@ -275,7 +275,7 @@ export const RegisterPage: React.FC = () => {
                     value={name} 
                     onChange={(e) => setName(e.target.value)} 
                     placeholder={t.namePlaceholder} 
-                    className="w-full pl-14 pr-4 py-3.5 bg-gray-50 border-2 border-gray-100 rounded-2xl focus:border-amber-400 focus:bg-white focus:outline-none" 
+                    className="w-full pl-14 pr-4 py-3.5 bg-gray-50 border-2 border-gray-100 rounded-2xl focus:border-amber-400 focus:bg-white focus:outline-none text-gray-900 placeholder:text-gray-400" 
                   />
                 </div>
               </div>
@@ -293,7 +293,7 @@ export const RegisterPage: React.FC = () => {
                     value={phone} 
                     onChange={(e) => setPhone(formatPhone(e.target.value))} 
                     placeholder="+998 XX XXX XX XX" 
-                    className="w-full pl-14 pr-4 py-3.5 bg-gray-50 border-2 border-gray-100 rounded-2xl focus:border-amber-400 focus:bg-white focus:outline-none" 
+                    className="w-full pl-14 pr-4 py-3.5 bg-gray-50 border-2 border-gray-100 rounded-2xl focus:border-amber-400 focus:bg-white focus:outline-none text-gray-900 placeholder:text-gray-400" 
                   />
                 </div>
               </div>
@@ -311,7 +311,7 @@ export const RegisterPage: React.FC = () => {
                     value={address} 
                     onChange={(e) => setAddress(e.target.value)} 
                     placeholder={t.addressPlaceholder} 
-                    className="w-full pl-14 pr-4 py-3.5 bg-gray-50 border-2 border-gray-100 rounded-2xl focus:border-amber-400 focus:bg-white focus:outline-none" 
+                    className="w-full pl-14 pr-4 py-3.5 bg-gray-50 border-2 border-gray-100 rounded-2xl focus:border-amber-400 focus:bg-white focus:outline-none text-gray-900 placeholder:text-gray-400" 
                   />
                 </div>
               </div>

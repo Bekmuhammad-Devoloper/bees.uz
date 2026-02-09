@@ -92,7 +92,7 @@ const LoginPage = () => {
           <div className='space-y-4'>
             <div>
               <label className='block text-sm font-medium text-gray-700 mb-2'>Telefon raqam</label>
-              <input type='tel' value={phone} onChange={(e) => setPhone(e.target.value)} placeholder='+998 90 123 45 67' className='w-full px-4 py-4 rounded-2xl border border-gray-200 bg-gray-50 focus:outline-none focus:ring-2 focus:ring-amber-400 text-lg' />
+              <input type='tel' value={phone} onChange={(e) => setPhone(e.target.value)} placeholder='+998 90 123 45 67' className='w-full px-4 py-4 rounded-2xl border border-gray-200 bg-gray-50 focus:outline-none focus:ring-2 focus:ring-amber-400 text-lg text-gray-900 placeholder:text-gray-400' />
             </div>
             <button type='button' onClick={handleSendOtp} disabled={isLoading || phone.length < 13} className='w-full py-4 bg-gradient-to-r from-amber-400 to-orange-500 text-white font-semibold rounded-2xl shadow-lg disabled:opacity-50 active:scale-[0.98] transition-all text-lg'>
               {sendOtpMutation.isPending ? 'Yuborilmoqda...' : 'Davom etish'}
@@ -103,7 +103,7 @@ const LoginPage = () => {
             <p className='text-sm text-gray-600 text-center mb-4'>{phone} raqamiga kod yuborildi</p>
             <div>
               <label className='block text-sm font-medium text-gray-700 mb-2'>SMS kod</label>
-              <input type='text' value={code} onChange={(e) => setCode(e.target.value.replace(/\D/g, '').slice(0, 6))} placeholder='123456' className='w-full px-4 py-4 rounded-2xl border border-gray-200 bg-gray-50 focus:outline-none focus:ring-2 focus:ring-amber-400 text-lg text-center tracking-[0.5em] font-mono' autoFocus />
+              <input type='text' value={code} onChange={(e) => setCode(e.target.value.replace(/\D/g, '').slice(0, 6))} placeholder='123456' className='w-full px-4 py-4 rounded-2xl border border-gray-200 bg-gray-50 focus:outline-none focus:ring-2 focus:ring-amber-400 text-lg text-center tracking-[0.5em] font-mono text-gray-900 placeholder:text-gray-400' autoFocus />
             </div>
             <button type='button' onClick={handleLogin} disabled={isLoading || code.length < 4} className='w-full py-4 bg-gradient-to-r from-amber-400 to-orange-500 text-white font-semibold rounded-2xl shadow-lg disabled:opacity-50 active:scale-[0.98] transition-all text-lg'>
               {loginMutation.isPending ? 'Tekshirilmoqda...' : 'Kirish'}

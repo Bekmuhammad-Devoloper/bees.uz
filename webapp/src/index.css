@@ -19,6 +19,14 @@
     background-color: transparent !important;
     background: transparent !important;
   }
+
+  /* Telegram WebApp input text color fix */
+  input, textarea, select {
+    color: #111827 !important;
+  }
+  input::placeholder, textarea::placeholder {
+    color: #9ca3af !important;
+  }
 }
 
 /* Aniq va tiniq matnlar - oddiy oq/qora ranglar */
