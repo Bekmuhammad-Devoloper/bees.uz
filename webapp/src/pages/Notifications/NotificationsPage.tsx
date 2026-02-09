@@ -16,6 +16,14 @@ const typeColors: Record<NotificationType, string> = {
   reminder: 'bg-yellow-500',
   system: 'bg-gray-500',
   promotion: 'bg-green-500',
+  appointment_created: 'bg-blue-500',
+  appointment_confirmed: 'bg-green-500',
+  appointment_cancelled: 'bg-red-500',
+  appointment_reminder: 'bg-yellow-500',
+  appointment_completed: 'bg-emerald-500',
+  service_order_created: 'bg-indigo-500',
+  service_order_confirmed: 'bg-teal-500',
+  service_order_completed: 'bg-cyan-500',
 };
 
 const typeIcons: Record<NotificationType, string> = {
@@ -23,6 +31,14 @@ const typeIcons: Record<NotificationType, string> = {
   reminder: '⏰',
   system: '⚙️',
   promotion: '🎉',
+  appointment_created: '📅',
+  appointment_confirmed: '✅',
+  appointment_cancelled: '❌',
+  appointment_reminder: '⏰',
+  appointment_completed: '🎉',
+  service_order_created: '🛒',
+  service_order_confirmed: '✅',
+  service_order_completed: '🎉',
 };
 
 export const NotificationsPage: React.FC = () => {
