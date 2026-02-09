@@ -1,0 +1,25 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Test Soft Delete",
+			"type": "shell",
+			"command": "node c:\\Users\\Onyx_PC\\Desktop\\bees\\test-softdelete.js"
+		},
+		{
+			"label": "soft-delete-test",
+			"type": "shell",
+			"command": "node c:\\Users\\Onyx_PC\\Desktop\\bees\\test-softdelete.js"
+		},
+		{
+			"label": "test-api-call",
+			"type": "shell",
+			"command": "Push-Location c:\\Users\\Onyx_PC\\Desktop\\bees\\webapp; node c:\\Users\\Onyx_PC\\Desktop\\bees\\test-softdelete.js"
+		},
+		{
+			"label": "test-softdelete-run",
+			"type": "shell",
+			"command": "node c:\\Users\\Onyx_PC\\Desktop\\bees\\test-softdelete.js"
+		}
+	]
+}

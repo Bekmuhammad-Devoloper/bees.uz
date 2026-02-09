@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Build
+bees-medical/dist/
+webapp/dist/
+
+# Environment
+.env
+.env.local
+.env.production
+deploy/.env.production
+
+# Debug & test scripts (root level)
+*.js
+!webapp/**/*.js
+!bees-medical/**/*.js
+debug-*.txt
+test-*.txt
+build-result.txt
+tsc-result.txt
+*-result.txt
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+*.swp
+*.swo
+
+# Misc
+*.tgz
+.cache/
